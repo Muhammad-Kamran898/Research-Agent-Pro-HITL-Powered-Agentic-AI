@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run:*)",
+      "Bash(printf \"What is AI?\\\\nquit\\\\n\")",
+      "Bash(printf \"Search for latest news about quantum computing\\\\nquit\\\\n\")",
+      "Bash(printf \"Search for quantum computing\\\\nquit\\\\n\")",
+      "Bash(printf \"Search for quantum computing\\\\na\\\\nquit\\\\n\")",
+      "Bash(printf \"Search for AI\\\\nedit\\\\n{\"\"query\"\": \"\"machine learning\"\"}\\\\nquit\\\\n\")",
+      "Bash(printf \"Search for AI\\\\nr\\\\nnot needed\\\\nquit\\\\n\")",
+      "Bash(printf \"What is machine learning? Use both web search and arxiv\\\\nquit\\\\n\")",
+      "Bash(printf \"Tell me about Python\\\\nquit\\\\n\")",
+      "Bash(printf \"What is AI?\\\\na\\\\nquit\\\\n\")",
+      "Bash(python -c \"import app; print\\(''Import successful''\\)\")",
+      "Bash(pip install:*)",
+      "Bash(python -m pip install streamlit -q)",
+      "Bash(uv pip:*)",
+      "Bash(timeout 10 streamlit run app.py --server.headless true)"
+    ]
+  }
+}
